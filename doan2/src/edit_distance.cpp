@@ -7,7 +7,7 @@ Table ed_build_table(const std::string& a, const std::string& b) {
 
     for (int i = 0; i <= n; i++) d[i][0] = i;   // a[0..i) -> rỗng: xóa i ký tự
     for (int j = 0; j <= m; j++) d[0][j] = j;   // rỗng -> b[0..j): thêm j ký tự
-
+//khoa 
     for (int i = 1; i <= n; i++) {
         for (int j = 1; j <= m; j++) {
             if (a[i - 1] == b[j - 1])
